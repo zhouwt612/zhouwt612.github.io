@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, my name is Zhou Wentao (周文涛). I am currently an Senior Staff Engineer, specializing in short-range communications. I received my Ph.D. in Electrical Engineering from Korea University.
+Hi, my name is Zhou Wentao (周文涛). I am currently a Senior Staff Engineer, specializing in short-range communications. I received my Ph.D. in Electrical Engineering from Korea University.
 
 
 # Education
