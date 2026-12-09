@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, my name is Zhou Wentao (周文涛). I am currently an engineer at Huawei Singapore Research Center, specializing in short-range communications within the IEEE 802.11 standards framework. I received my Ph.D. in Electrical Engineering from Korea University.
+Hi, my name is Zhou Wentao (周文涛). I am currently an Senior Staff Engineer, specializing in short-range communications. I received my Ph.D. in Electrical Engineering from Korea University.
 
 
 # Education
@@ -48,9 +48,6 @@ Hi, my name is Zhou Wentao (周文涛). I am currently an engineer at Huawei Sin
 
 
 # Research Experience
-- 2025.12 - Now: Huawei Singapore Research Center, Singapore  
-  Senior Staff Engineer, Short-range Communication  
-  
 - 2020.03 - 2025.08: Korea University, New Engineering Building, South Korea  
   Research Assistant, Communication and Intelligent System Lab (CISL)  
   Topic: Robust Precoding Designs for Multiple Antenna Systems with Limited Feedback
